@@ -1,0 +1,216 @@
+{
+  "summary": {
+    "total_tests": 23,
+    "passed_tests": 23,
+    "success_rate": 100.0
+  },
+  "detailed_results": [
+    {
+      "name": "API Root",
+      "method": "GET",
+      "endpoint": "",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Basic API connectivity test"
+    },
+    {
+      "name": "Create Todo",
+      "method": "POST",
+      "endpoint": "todos",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Create a new todo with high priority"
+    },
+    {
+      "name": "Get All Todos",
+      "method": "GET",
+      "endpoint": "todos",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Fetch all todos"
+    },
+    {
+      "name": "Update Todo",
+      "method": "PUT",
+      "endpoint": "todos/db3a7314-9737-4c91-ad92-63a4cbb02fe5",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Mark todo as completed and change priority"
+    },
+    {
+      "name": "Delete Todo",
+      "method": "DELETE",
+      "endpoint": "todos/db3a7314-9737-4c91-ad92-63a4cbb02fe5",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Delete the test todo"
+    },
+    {
+      "name": "Create Note",
+      "method": "POST",
+      "endpoint": "notes",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Create a quick note"
+    },
+    {
+      "name": "Get All Notes",
+      "method": "GET",
+      "endpoint": "notes",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Fetch all notes"
+    },
+    {
+      "name": "Delete Note",
+      "method": "DELETE",
+      "endpoint": "notes/1b29e2c6-f4a4-4799-8c46-8e05ba1fa66b",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Delete the test note"
+    },
+    {
+      "name": "Create Habit",
+      "method": "POST",
+      "endpoint": "habits",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Create a new habit"
+    },
+    {
+      "name": "Get All Habits",
+      "method": "GET",
+      "endpoint": "habits",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Fetch all habits"
+    },
+    {
+      "name": "Update Habit",
+      "method": "PUT",
+      "endpoint": "habits/c4d505c4-d5a1-405f-93db-b7403cf46a00",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Mark habit as completed for today"
+    },
+    {
+      "name": "Delete Habit",
+      "method": "DELETE",
+      "endpoint": "habits/c4d505c4-d5a1-405f-93db-b7403cf46a00",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Delete the test habit"
+    },
+    {
+      "name": "Create Journal",
+      "method": "POST",
+      "endpoint": "journal",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Create a journal entry for today"
+    },
+    {
+      "name": "Get All Journals",
+      "method": "GET",
+      "endpoint": "journal",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Fetch all journal entries"
+    },
+    {
+      "name": "Get Journal by Date",
+      "method": "GET",
+      "endpoint": "journal/2025-12-31",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Fetch journal entry for specific date"
+    },
+    {
+      "name": "Create Goal",
+      "method": "POST",
+      "endpoint": "goals",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Create a new goal"
+    },
+    {
+      "name": "Get All Goals",
+      "method": "GET",
+      "endpoint": "goals",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Fetch all goals"
+    },
+    {
+      "name": "Update Goal Progress",
+      "method": "PUT",
+      "endpoint": "goals/10b96657-d171-4bce-9de1-1c5877c8759b",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Update goal progress to 50%"
+    },
+    {
+      "name": "Delete Goal",
+      "method": "DELETE",
+      "endpoint": "goals/10b96657-d171-4bce-9de1-1c5877c8759b",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Delete the test goal"
+    },
+    {
+      "name": "Create Mood",
+      "method": "POST",
+      "endpoint": "moods",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Create a mood entry for today"
+    },
+    {
+      "name": "Get All Moods",
+      "method": "GET",
+      "endpoint": "moods",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Fetch all mood entries"
+    },
+    {
+      "name": "Create Pomodoro Session",
+      "method": "POST",
+      "endpoint": "pomodoro",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Create a pomodoro session"
+    },
+    {
+      "name": "Get All Pomodoro Sessions",
+      "method": "GET",
+      "endpoint": "pomodoro",
+      "expected_status": 200,
+      "actual_status": 200,
+      "success": true,
+      "description": "Fetch all pomodoro sessions"
+    }
+  ]
+}

@@ -43,7 +43,7 @@ const PomodoroWidget = () => {
       try {
         await axios.post(`${API}/pomodoro`, {
           task_name: taskName || 'Unnamed task',
-          duration: 25,
+          duration: 50,
         });
         toast.success('Pomodoro session completed! Take a break.');
       } catch (error) {

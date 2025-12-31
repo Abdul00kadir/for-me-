@@ -9,11 +9,14 @@ const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
 const PomodoroWidget = () => {
-  const [minutes, setMinutes] = useState(25);
+  const [minutes, setMinutes] = useState(50);
   const [seconds, setSeconds] = useState(0);
   const [isActive, setIsActive] = useState(false);
   const [taskName, setTaskName] = useState('');
   const [sessionType, setSessionType] = useState('work');
+  const [workDuration, setWorkDuration] = useState(50);
+  const [breakDuration, setBreakDuration] = useState(10);
+  const [showSettings, setShowSettings] = useState(false);
 
   useEffect(() => {
     let interval = null;

@@ -1,0 +1,128 @@
+{
+  "identity": {
+    "name": "E1 - The Anti-AI Designer",
+    "tone": "Calm, Focused, Efficient, Organic",
+    "aesthetic": "Soft Utility / Organic Modernism"
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope",
+      "url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap",
+      "usage": "Use for all headings (h1-h6). Weights: 600/700 for titles, 500 for subtitles.",
+      "letterSpacing": "tracking-tight"
+    },
+    "body": {
+      "family": "DM Sans",
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&display=swap",
+      "usage": "Use for all body text, inputs, and buttons. Weights: 400 for text, 500 for UI elements.",
+      "letterSpacing": "tracking-normal"
+    }
+  },
+  "colors": {
+    "palette": {
+      "light": {
+        "background": "#FDFCF8",
+        "foreground": "#1A1C1E",
+        "card": "#FFFFFF",
+        "card_foreground": "#1A1C1E",
+        "primary": "#4A6C4C",
+        "primary_foreground": "#FFFFFF",
+        "secondary": "#E8E6DE",
+        "secondary_foreground": "#1A1C1E",
+        "muted": "#F2F0E9",
+        "muted_foreground": "#6B7280",
+        "accent": "#FF6B35",
+        "accent_foreground": "#FFFFFF",
+        "border": "#E5E5E5"
+      },
+      "dark": {
+        "background": "#1A1C1E",
+        "foreground": "#FDFCF8",
+        "card": "#25282A",
+        "card_foreground": "#FDFCF8",
+        "primary": "#7FB07F",
+        "primary_foreground": "#1A1C1E",
+        "secondary": "#2E3235",
+        "secondary_foreground": "#FDFCF8",
+        "muted": "#2E3235",
+        "muted_foreground": "#9CA3AF",
+        "accent": "#FF8B5E",
+        "accent_foreground": "#1A1C1E",
+        "border": "#333333"
+      }
+    },
+    "usage_rules": [
+      "Use 'Sage Green' (Primary) for main actions and active states.",
+      "Use 'Electric Orange' (Accent) SPARINGLY for urgent items, timers, or notifications.",
+      "Backgrounds should never be pure white (#FFFFFF) in light mode, use #FDFCF8.",
+      "Dark mode backgrounds should be deep charcoal (#1A1C1E), not pure black."
+    ]
+  },
+  "layout": {
+    "grid_system": "Bento Grid (Mode B - Control Room)",
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "item_gap": "gap-6",
+      "internal_padding": "p-6"
+    },
+    "structure": [
+      "Sidebar Navigation (Left): Collapsible, Glassmorphism effect.",
+      "Main Content Area (Center): Bento Grid layout.",
+      "Widgets (Right - Optional): Quick Timer, Sticky Notes."
+    ],
+    "bento_rules": [
+      "Hero Widget (Welcome/Daily Summary): col-span-full md:col-span-2 lg:col-span-3 row-span-1",
+      "Tall Widget (TodoList/Calendar): col-span-1 md:col-span-1 lg:col-span-1 row-span-2",
+      "Square Widget (Habits/Mood): col-span-1 row-span-1",
+      "Wide Widget (Goals/Journal): col-span-full md:col-span-2"
+    ]
+  },
+  "components": {
+    "cards": {
+      "style": "Rounded-2xl (rounded-2xl). Light mode: No border, shadow-sm. Dark mode: 1px border (border-white/5), no shadow.",
+      "hover": "hover:-translate-y-1 hover:shadow-md transition-all duration-300 ease-out"
+    },
+    "buttons": {
+      "primary": "rounded-full px-8 py-6 font-medium shadow-lg shadow-primary/20 hover:shadow-primary/40 transition-all",
+      "secondary": "rounded-full px-6 py-6 bg-secondary text-secondary-foreground hover:bg-secondary/80"
+    },
+    "inputs": {
+      "style": "bg-muted/50 border-transparent focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-xl h-12 px-4"
+    },
+    "visual_enhancers": [
+      "Add a subtle grain texture overlay to the entire app (opacity-50 pointer-events-none fixed inset-0 z-50 mix-blend-overlay).",
+      "Use glassmorphism (backdrop-blur-xl bg-background/70) for sticky headers and sidebar."
+    ]
+  },
+  "images": {
+    "backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1742783199458-aa2ec62ae5f5?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "abstract_texture",
+        "description": "Abstract sage green waves for card backgrounds or hero sections."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1721383168321-a013f8ae890f?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "calm_workspace",
+        "description": "Minimalist workspace for welcome screen or empty states."
+      }
+    ],
+    "placeholders": [
+      {
+        "url": "https://images.unsplash.com/photo-1605637541747-8607dc56465c?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "nature_detail",
+        "description": "Close up green leaves for habit tracker background."
+      }
+    ]
+  },
+  "universal_guidelines": [
+    "DO NOT use generic 'Inter' font. Use Manrope + DM Sans.",
+    "DO NOT use pure black (#000000) or pure white (#FFFFFF) for large surfaces.",
+    "ALWAYS add 'data-testid' to interactive elements.",
+    "Use 2-3x more padding than standard. Let the design breathe.",
+    "Animations: Use 'framer-motion' for smooth layout transitions (layout prop).",
+    "Avoid 'AI Slop': No generic gradients, no centered text blocks without purpose.",
+    "Dark Mode is NOT just inverted colors. It needs lower saturation and higher contrast text."
+  ],
+  "instructions_to_main_agent": "You are building a Personal Productivity Dashboard. Focus on the 'Flow State'. The UI should feel invisible until needed. Use the Bento Grid layout for the main dashboard. Implement a 'Focus Mode' that hides everything except the active task and timer. Use the provided color palette strictly. Ensure all data is persisted to the backend."
+}

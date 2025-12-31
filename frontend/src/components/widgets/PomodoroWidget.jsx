@@ -58,7 +58,7 @@ const PomodoroWidget = () => {
     } else {
       toast.success('Break complete! Ready for another session?');
       setSessionType('work');
-      setMinutes(25);
+      setMinutes(50);
       setSeconds(0);
     }
   };
@@ -70,7 +70,7 @@ const PomodoroWidget = () => {
   const resetTimer = () => {
     setIsActive(false);
     if (sessionType === 'work') {
-      setMinutes(25);
+      setMinutes(50);
     } else {
       setMinutes(5);
     }
